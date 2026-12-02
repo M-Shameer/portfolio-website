@@ -1,5 +1,13 @@
-# portfolio-website
+# Portfolio Website – Muhammad Shameer
+
 Dynamic personal portfolio website with a PHP, MySQL and PDO-based admin CMS.
+
+[![Live Website](https://img.shields.io/badge/Live%20Website-Visit-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://shameer-developer-portfolio.great-site.net)
+![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white)
+![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
+![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
+
+🌐 **Live:** [shameer-developer-portfolio.great-site.net](https://shameer-developer-portfolio.great-site.net)
 
 ## 🏗️ System Architecture
 
@@ -68,3 +76,10 @@ flowchart TD
 - Contact form with database storage
 - Image and document uploads
 - Responsive user interface
+
+## 👨‍💻 Author
+
+**Muhammad Shameer** – BSCS student at NUML Islamabad
+
+- Portfolio: [shameer-developer-portfolio.great-site.net](https://shameer-developer-portfolio.great-site.net)
+- GitHub: [@M-Shameer](https://github.com/M-Shameer)
