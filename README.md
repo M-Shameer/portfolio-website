@@ -77,6 +77,11 @@ flowchart TD
 - Image and document uploads
 - Responsive user interface
 
+### More diagrams
+
+Data model, contact form security steps, admin login sequence and file uploads:
+[docs/WORKFLOWS.md](docs/WORKFLOWS.md)
+
 ## 👨‍💻 Author
 
 **Muhammad Shameer** – BSCS student at NUML Islamabad
